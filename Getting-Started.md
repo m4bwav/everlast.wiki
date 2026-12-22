@@ -44,12 +44,12 @@ From the plugin folder:
 python scripts/everlast.py vault where
 ```
 
-On the PC that checked this page it printed:
+It prints three lines of this form (your folders will differ):
 
 ```text
-plugin root: C:\Users\m4bwa\...\everlast
-vault: C:\Users\m4bwa\everlast-vault (exists)
-registry: C:\Users\m4bwa\everlast-vault\registry.json
+plugin root: C:\Users\you\claude-plugins\everlast-protocol
+vault: C:\Users\you\everlast-vault (exists)
+registry: C:\Users\you\everlast-vault\registry.json
 ```
 
 No vault yet? `python scripts/everlast.py vault init` makes one. Then, in a project, ask your agent "set up everlast for this repo", and at the end of work "write down what we learned".
